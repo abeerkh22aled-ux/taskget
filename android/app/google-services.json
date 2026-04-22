@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "233538585202",
+    "project_id": "abeer-e7e4b",
+    "storage_bucket": "abeer-e7e4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233538585202:android:5219f60820c4935d47f8eb",
+        "android_client_info": {
+          "package_name": "com.example.ac"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVpr5hhJ9uhKkEBFkY_axiQr3LG_LBsOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233538585202:android:e7268b329e526c0547f8eb",
+        "android_client_info": {
+          "package_name": "com.example.taskget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVpr5hhJ9uhKkEBFkY_axiQr3LG_LBsOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233538585202:android:04d2fe7f16e49a6347f8eb",
+        "android_client_info": {
+          "package_name": "com.example.untitle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVpr5hhJ9uhKkEBFkY_axiQr3LG_LBsOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
